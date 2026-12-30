@@ -27,6 +27,10 @@ A **snscrape cookbook** — social media scraping from Python and CLI. Install r
 
 Researchers who collect public social posts for analysis.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
